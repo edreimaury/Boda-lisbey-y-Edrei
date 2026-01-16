@@ -113,9 +113,9 @@ function subir(){
     Array.from(input.files).forEach(file => {
         const formData = new FormData();
         formData.append("file", file);
-        formData.append("upload_preset", "TU_UPLOAD_PRESET"); // reemplaza con tu preset
+        formData.append("upload_preset", "boda_fotos"); // reemplaza con tu preset
        
-        fetch("https://api.cloudinary.com/v1_1/TU_CLOUD_NAME/auto/upload", { // reemplaza con tu cloud name
+        fetch("https://api.cloudinary.com/v1_1/dn9wcrsww/auto/upload", { // reemplaza con tu cloud name
             method: "POST",
             body: formData
         })
